@@ -1,5 +1,3 @@
-# Wiki
-
 Welcome to the [fish-shop](https://github.com/fish-shop) wiki! 🐟
 
 You'll find additional information for the projects that we maintain here, including:
