@@ -1,0 +1,66 @@
+# Supplementary project documentation
+
+This document contains information that is supplementary to the `README.md` files for each GitHub Action project in the [fish-shop](https://github.com/fish-shop).
+
+## Dependency graph
+
+The diagram below shows dependencies between [fish-shop](https://github.com/fish-shop) actions. A solid line indicates an explicit dependency (i.e. one declared and satisfied directly within the action file itself) and a dotted line represents an implicit dependency (i.e. those not directly satisfied by an action but which _must_ be satisfied for the action to function). The only external dependency required by all actions is [fish shell](https://fishshell.com). This can be installed on a runner in a prerequisite workflow step using the [fish-shop/install-fish-shell](https://github.com/fish-shop/install-fish-shell) action.
+
+```mermaid
+graph LR
+    classDef action stroke:#00f
+    classDef external stroke:#bada55
+
+    id1(install-fish-shell)
+    id2(install-plugin)
+    id3(install-plugin-manager)
+    id4(syntax-check)
+    id5(run-fishtape-tests)
+
+    id2:::action & id3:::action & id4:::action & id5:::action -.-> fish:::external
+    id1:::action 
+
+    id2 --> id3
+    id5 --> id2
+
+```
+
+> [!NOTE]
+> Some dependencies have been omitted for brevity. For example, [fish-shop/install-fish-shell](https://github.com/fish-shop/install-fish-shell) requires `bash` and `brew` when running on a `macOS`-based runner and `bash`, `sudo`, `apt-add-repository`, and `apt-get` when running on a `ubuntu`-based runner. These dependencies are satisfied by all GitHub-hosted runners and are therefore not shown in the diagram above. 🚀
+
+## Versioning scheme
+
+All [fish-shop](https://github.com/fish-shop) projects use the [Semantic Versioning 2.0.0](https://semver.org) scheme. Each release is tagged with a `MAJOR.MINOR.PATCH` tag (e.g. `v1.0.0`). In addition, each project contains a workflow which automatically updates matching `MAJOR.MINOR` and `MAJOR` tags to the same commit as that of the `MAJOR.MINOR.PATCH` tag. This allows users the freedom to specify an exact version in a workflow (`v1.0.0`) or a version with only major and minor version (e.g. `v1.0`) or major version (e.g. `v1`). The latter two options would result in workflow runs automatically using the latest available version of an action with either a matching major and minor version or just a matching major version.
+
+```mermaid
+%%{init: { 'theme': 'default' , 'themeVariables': {
+    'git0': '#4585ed',
+    'git1': '#edad45'
+} } }%%
+gitGraph
+    commit
+    branch feature
+    commit
+    commit
+    commit
+    checkout main
+    merge feature tag: "v1.0.0"
+    branch another-feature
+    commit
+    commit
+    commit
+    checkout main
+    merge another-feature tag: "v1.1.0, v1.1, v1"
+    checkout main
+```
+
+> [!TIP]
+> For improved security we recommend that workflow authors use a commit hash when specifying the version of an external GitHub action in a workflow (such as those provided by [fish-shop](https://github.com/fish-shop) with an optional comment indicating the version tag. For example:
+>
+> ```yaml
+> uses: fish-shop/install-fish-shell@81b9ed7df3410232158bb4da19425637d9e6f455 # v1.0.10
+>   ...
+> ```
+> Git tags are _mutable_ and could be manipulated by a bad actor without your knowledge (i.e. `v1.0.0` today may not reference the same commit as `v1.0.0` at some other point in time, potentially leading to exfiltration of sensitive information such as might be obtained from environment variables in your runner).
+>
+> To make the process of maintaining up to date dependencies, consider [keeping your dependencies updated automatically with Dependabot version updates](https://docs.github.com/en/code-security/dependabot/dependabot-version-updates).
