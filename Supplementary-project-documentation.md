@@ -53,7 +53,7 @@ gitGraph
 ```
 
 > [!TIP]
-> For improved security we recommend that workflow authors use a commit hash when specifying the version of an external GitHub action in a workflow (such as those provided by [fish-shop](https://github.com/fish-shop) with an optional comment indicating the version tag. For example:
+> For improved security we recommend that workflow authors use a commit hash when specifying the version of an external GitHub action in a workflow (such as those provided by [fish-shop](https://github.com/fish-shop)) with an optional comment indicating the version tag. For example:
 >
 > ```yaml
 > uses: fish-shop/install-fish-shell@81b9ed7df3410232158bb4da19425637d9e6f455 # v1.0.10
