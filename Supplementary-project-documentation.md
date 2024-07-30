@@ -28,7 +28,7 @@ graph LR
 
 ## Versioning scheme
 
-All [fish-shop](https://github.com/fish-shop) projects use the [Semantic Versioning 2.0.0](https://semver.org) scheme. Each release is tagged with a `MAJOR.MINOR.PATCH` tag (e.g. `v1.0.0`). In addition, each project contains a workflow which automatically updates matching `MAJOR.MINOR` and `MAJOR` tags to the same commit as that of the `MAJOR.MINOR.PATCH` tag. This allows users the freedom to specify an exact version in a workflow (`v1.0.0`) or a version with only major and minor version (e.g. `v1.0`) or major version (e.g. `v1`). The latter two options would result in workflow runs automatically using the latest available version of an action with either a matching major and minor version or just a matching major version.
+All [fish-shop](https://github.com/fish-shop) projects use the [Semantic Versioning 2.0.0](https://semver.org) scheme. Each release is tagged with a `MAJOR.MINOR.PATCH` tag (e.g. `v1.0.0`). In addition, each project contains a workflow which automatically updates matching `MAJOR.MINOR` and `MAJOR` tags to the same commit as that of the `MAJOR.MINOR.PATCH` tag. This allows users the freedom to specify an exact version in a workflow (`v1.0.0`) or a version with only major and minor numbers (e.g. `v1.0`) or major version number (e.g. `v1`). The latter two options would result in workflow runs automatically using the latest available version of the action with a matching major and minor version number or major version number respectively.
 
 ```mermaid
 %%{init: { 'theme': 'default' , 'themeVariables': {
