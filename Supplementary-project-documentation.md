@@ -2,7 +2,9 @@ This document contains information that is supplementary to the `README.md` file
 
 ## Dependency graph
 
-The diagram below visualises dependencies between [fish-shop](https://github.com/fish-shop) actions in addition to external dependencies. A solid line indicates an explicit dependency (i.e. one declared and satisfied directly within the action file itself) and a dotted line represents an implicit dependency (i.e. those not directly satisfied by an action but which _must_ be satisfied in a workflow for the action to function correctly). The only external dependency required by all but one of the available actions is [fish shell](https://fishshell.com). This can be installed on a runner in a workflow step using the [fish-shop/install-fish-shell](https://github.com/fish-shop/install-fish-shell) action.
+The diagram below indicates dependencies between [fish-shop](https://github.com/fish-shop) actions and some external dependencies. A solid line indicates an explicit dependency (i.e. one declared and satisfied directly within the action file itself) and a dotted line represents an implicit dependency (i.e. those not directly satisfied by an action but which _must_ be satisfied in a workflow for the action to function correctly).
+
+The only external dependency required by all but one of the actions maintained by [fish-shop](https://github.com/fish-shop) is [fish shell](https://fishshell.com). This can be installed in a workflow step using the [fish-shop/install-fish-shell](https://github.com/fish-shop/install-fish-shell) action if not already present in a runner.
 
 ```mermaid
 graph LR
@@ -24,11 +26,11 @@ graph LR
 ```
 
 > [!NOTE]
-> Some dependencies have been omitted for brevity. For example, [fish-shop/install-fish-shell](https://github.com/fish-shop/install-fish-shell) requires `bash` and `brew` when running on a `macOS`-based runner and `bash`, `sudo`, `apt-add-repository`, and `apt-get` when running on a `ubuntu`-based runner. These dependencies are satisfied by all GitHub-hosted runners and are therefore not shown in the diagram above. 🚀
+> Some dependencies have been omitted for brevity. For example, [fish-shop/install-fish-shell](https://github.com/fish-shop/install-fish-shell) requires `bash` and `brew` when running on a `macOS`-based runner and `bash`, `sudo`, `apt-add-repository`, and `apt-get` when running on a `ubuntu`-based runner. These command dependencies are satisfied by all GitHub-hosted runners and are therefore not included in the diagram above. 🚀
 
 ## Versioning scheme
 
-All [fish-shop](https://github.com/fish-shop) follow the [Semantic Versioning 2.0.0](https://semver.org) scheme with the addition of a leading `v` prefix in git tags. Each release is tagged with a `vMAJOR.MINOR.PATCH` tag (e.g. `v1.0.0`). In addition, each project contains a workflow which automatically updates matching `vMAJOR.MINOR` and `vMAJOR` tags to the same commit as that of the `vMAJOR.MINOR.PATCH` tag. This allows users the freedom to specify an exact version in a workflow (`v1.0.0`) or a version with only major and minor numbers (e.g. `v1.0`) or only a major version number (e.g. `v1`). The latter two options would result in workflow runs automatically using the latest available version of the action with a matching major and minor version number or matching major version number respectively.
+All custom [fish-shop](https://github.com/fish-shop) GitHub actions follow the [Semantic Versioning 2.0.0](https://semver.org) scheme with the addition of a leading `v` prefix. Each release is tagged with a `vMAJOR.MINOR.PATCH` tag (e.g. `v1.0.0`). In addition, each project contains a workflow which automatically updates matching `vMAJOR.MINOR` and `vMAJOR` tags to the same commit as that of the `vMAJOR.MINOR.PATCH` tag. This allows users the freedom to specify an exact version in a workflow (`v1.0.0`) or a version with only major and minor numbers (e.g. `v1.0`) or only a major version number (e.g. `v1`). The latter two options would result in workflow runs automatically using the latest available version of the action with a matching major and minor version number or matching major version number respectively.
 
 ```mermaid
 %%{init: { 'theme': 'default' , 'themeVariables': {
