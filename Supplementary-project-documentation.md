@@ -61,6 +61,6 @@ gitGraph
 > uses: fish-shop/install-fish-shell@81b9ed7df3410232158bb4da19425637d9e6f455 # v1.0.10
 >   ...
 > ```
-> Git tags are _mutable_ and could be manipulated by a bad actor without your knowledge (e.g. `v1.0.0` today may not reference the same commit as it did at some other point in time) potentially leading to exfiltration of sensitive information such as might be obtained from environment variables in your runner.
+> Git tags are _mutable_ and could be manipulated by a bad actor without your knowledge (e.g. `v1.0.0` today may not reference the same commit as it did at some other point in time) potentially leading to exfiltration of sensitive information such as might be obtained from environment variables in your workflow runner.
 >
 > Consider [keeping your dependencies updated automatically with Dependabot version updates](https://docs.github.com/en/code-security/dependabot/dependabot-version-updates) to make the process easier.
