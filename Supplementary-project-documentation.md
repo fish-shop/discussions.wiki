@@ -1,4 +1,4 @@
-This document contains information that is supplementary to the `README.md` files for each GitHub Action project in the [fish-shop](https://github.com/fish-shop).
+This document contains information that is supplementary to the `README.md` file of each custom GitHub action project maintained by [fish-shop](https://github.com/fish-shop).
 
 ## Dependency graph
 
