@@ -26,7 +26,7 @@ graph LR
 ```
 
 > [!NOTE]
-> Command dependencies have been omitted for brevity. For example, [fish-shop/install-fish-shell](https://github.com/fish-shop/install-fish-shell) requires `bash` and `brew` when running on a `macOS`-based runner and `bash`, `sudo`, `apt-add-repository`, and `apt-get` when running on a `ubuntu`-based runner. Such dependencies are satisfied by the GitHub-hosted runners and are therefore not included in the diagram above. 🚀
+> Command dependencies have been omitted for brevity. For example, [fish-shop/install-fish-shell](https://github.com/fish-shop/install-fish-shell) requires `bash` and `brew` when running on a `macOS`-based runner and `bash`, `sudo`, `apt-add-repository`, and `apt-get` when running on a `ubuntu`-based runner. Such dependencies are satisfied by GitHub-hosted runners and are therefore not included in the diagram above. 🚀
 
 ## Versioning scheme
 
