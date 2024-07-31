@@ -30,7 +30,7 @@ graph LR
 
 ## Versioning scheme
 
-All custom [fish-shop](https://github.com/fish-shop) GitHub actions follow the [Semantic Versioning 2.0.0](https://semver.org) scheme with the addition of a leading `v` prefix. Each release is tagged with a `vMAJOR.MINOR.PATCH` tag (e.g. `v1.0.0`). In addition, each project contains a workflow which automatically updates matching `vMAJOR.MINOR` and `vMAJOR` tags to the same commit as that of the `vMAJOR.MINOR.PATCH` tag. This allows users the freedom to specify an exact version in a workflow (`v1.0.0`) or a version with only major and minor numbers (e.g. `v1.0`) or only a major version number (e.g. `v1`). The latter two options would result in workflow runs automatically using the latest available version of the action with a matching major and minor version number or matching major version number respectively.
+All custom GitHub actions follow the [Semantic Versioning 2.0.0](https://semver.org) scheme with the addition of a leading `v` prefix. Each release is tagged with a `vMAJOR.MINOR.PATCH` tag (e.g. `v1.0.0`). In addition, each project contains a workflow which automatically updates matching `vMAJOR.MINOR` and `vMAJOR` tags to the same commit as that of the `vMAJOR.MINOR.PATCH` tag. This allows users the freedom to specify an exact version in a workflow (`v1.0.0`) or a version with only major and minor numbers (e.g. `v1.0`) or only a major version number (e.g. `v1`). The latter two options would result in workflow runs automatically using the latest available version of the action with a matching major and minor version number or matching major version number respectively.
 
 ```mermaid
 %%{init: { 'theme': 'default' , 'themeVariables': {
