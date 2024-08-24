@@ -69,7 +69,7 @@ gitGraph
 
 ## Repository ruleset
 
-New [fish-shop](https://github.com/fish-shop) projects should use the [custom ruleset](https://github.com/user-attachments/files/16738353/default.json) to enforce protections on the _default_ repository branch. This settings for this ruleset are detailed in the sections that follow.
+New [fish-shop](https://github.com/fish-shop) projects should use our [custom ruleset](https://github.com/user-attachments/files/16738353/default.json) to enforce protections on the _default_ repository branch. This settings for this ruleset are detailed in the sections that follow.
 
 ### Bypass list
 
