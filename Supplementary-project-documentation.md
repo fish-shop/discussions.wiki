@@ -66,3 +66,34 @@ gitGraph
 > Git tags are _mutable_ and could be manipulated by a bad actor without your knowledge (e.g. `v1.0.0` today may not reference the same commit as it did at some other point in time). Commit hashes on the other hand are unique and immutable. Relying on mutable git tags introduces the potential for exfiltration of sensitive information in some circumstances, such as might be obtained from environment variables in your workflow runner.
 >
 > Consider [keeping your dependencies updated automatically with Dependabot version updates](https://docs.github.com/en/code-security/dependabot/dependabot-version-updates) to make the process of using commit hashes easier.
+
+## Repository ruleset
+
+New [fish-shop](https://github.com/fish-shop) projects should use the [custom ruleset](https://github.com/user-attachments/files/16738353/default.json) to enforce protections on the _default_ repository branch. This settings for this ruleset are detailed in the sections that follow.
+
+### Bypass list
+
+- Organisation admin - Always allow
+- Repository admin - Allow for pull requests only
+
+### Targets
+
+- Default branch
+
+### Branch rules
+
+- Restrict creations
+- Restrict deletions
+- Require signed commits
+- Require a pull request before merging
+  - Require 1 approval
+  - Dismiss stale pull request approvals when new commits are pushed
+  - Require review from Code Owners
+  - Require approval of the most recent reviewable push
+  - Require conversation resolution before merging
+- Require status checks to pass
+  - Require branches to be up to date before merging
+  - _No_ required checks (these should be specified when importing the ruleset)
+- Block force pushes
+
+
