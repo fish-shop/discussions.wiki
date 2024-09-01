@@ -61,7 +61,7 @@ gitGraph
 > For improved security we recommend that workflow authors use a commit hash when specifying the version of an external GitHub action in a workflow (such as those provided by [fish-shop](https://github.com/fish-shop)) with an optional comment indicating the version tag. For example:
 >
 > ```yaml
-> uses: fish-shop/install-fish-shell@81b9ed7df3410232158bb4da19425637d9e6f455 # v1.0.10
+> uses: fish-shop/install-fish-shell@ a138cde6621a975172321d698e3bb025ff2f2004 # v1.0.15
 >   ...
 > ```
 > Git tags are _mutable_ and could be manipulated by a bad actor without your knowledge (e.g. `v1.0.0` today may not reference the same commit as it did at some other point in time). Commit hashes on the other hand are unique and immutable. Relying on mutable git tags introduces the potential for exfiltration of sensitive information in some circumstances, such as might be obtained from environment variables in your workflow runner.
