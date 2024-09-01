@@ -16,8 +16,9 @@ graph LR
     id3(install-plugin-manager)
     id4(syntax-check)
     id5(run-fishtape-tests)
+    id6(indent-check)
 
-    id2:::action & id3:::action & id4:::action & id5:::action -.-> fish:::external
+    id2:::action & id3:::action & id4:::action & id5:::action & id6:::action -.-> fish:::external
     id1:::action 
 
     id2 --> id3
