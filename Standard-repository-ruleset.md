@@ -1,4 +1,4 @@
-New [fish-shop](https://github.com/fish-shop) projects use our [standard repository ruleset](https://github.com/user-attachments/files/16923441/all.json) to enforce protections on _all_ repository branches. The configuration of this ruleset is detailed in the sections that follow.
+Our [standard repository ruleset](https://github.com/user-attachments/files/16923441/all.json) is used across [fish-shop](https://github.com/fish-shop) projects to enforce a number of protections against _all_ repository branches. The configuration of this ruleset is detailed in the sections that follow.
 
 ## Bypass list
 
