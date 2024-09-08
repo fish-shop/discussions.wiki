@@ -5,4 +5,4 @@ You'll find additional information for the projects that we maintain here, inclu
 - 🔒 [Project security](https://github.com/fish-shop/discussions/wiki/Project-security)
 - 📈 [Dependency graph](https://github.com/fish-shop/discussions/wiki/Dependency-graph)
 - 🔢 [Versioning scheme](https://github.com/fish-shop/discussions/wiki/versioning-scheme)
-- ✅ [Standard repository ruleset](https://github.com/fish-shop/discussions/wiki/versioning-scheme)
+- ✅ [Standard repository ruleset](https://github.com/fish-shop/discussions/wiki/standard-repository-ruleset)
