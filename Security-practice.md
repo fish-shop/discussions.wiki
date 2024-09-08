@@ -2,7 +2,7 @@
 
 Our standard security policy is presented here for convenience. Refer to the `SECURITY.md` file in each project (or click the "Security" tab from the repository overview page) for details that may supersede those presented here.
 
-## Supported Versions
+### Supported Versions
 
 Patches for security vulnerabilities will be made available at the earliest opportunity. The versions that are eligible for such patches depend on the [CVSS v3.1](https://www.first.org/cvss/v3-1/) severity rating:
 
@@ -11,7 +11,7 @@ Patches for security vulnerabilities will be made available at the earliest oppo
 | 9.0-10.0  | Releases within the previous three months |
 | 4.0-8.9   | Most recent release                       |
 
-## Reporting a Vulnerability
+### Reporting a Vulnerability
 
 In the first instance, please report suspected security vulnerabilities using [private vulnerability reporting](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability#privately-reporting-a-security-vulnerability) by navigating to the "Security" tab of the repository and clicking "Report a vulnerability". Alternatively, submit your report by email to **[marc.ransome@fidgetbox.co.uk](mailto:marc.ransome@fidgetbox.co.uk)**. You should generally expect a response within 48 hours.
 </details>
