@@ -1,0 +1,27 @@
+New [fish-shop](https://github.com/fish-shop) projects use our [standard repository ruleset](https://github.com/user-attachments/files/16923441/all.json) to enforce protections on _all_ repository branches. The configuration of this ruleset is detailed in the sections that follow.
+
+### Bypass list
+
+- Organisation admin - Always allow
+- Repository admin - Allow for pull requests only
+
+### Targets
+
+- Default branch
+- All branches
+
+### Branch rules
+
+- Restrict creations
+- Restrict deletions
+- Require signed commits
+- Require a pull request before merging
+  - Require 1 approval
+  - Dismiss stale pull request approvals when new commits are pushed
+  - Require review from Code Owners
+  - Require approval of the most recent reviewable push
+  - Require conversation resolution before merging
+- Require status checks to pass
+  - Require branches to be up to date before merging
+  - _No_ required checks (these should be specified when importing the ruleset)
+- Block force pushes
