@@ -1,6 +1,6 @@
 This document contains information that is supplementary to the `README.md` file in each of the custom GitHub action projects maintained by [fish-shop](https://github.com/fish-shop).
 
-## Dependency graph
+## Cross-project dependencies
 
 The diagram below indicates dependencies between [fish-shop](https://github.com/fish-shop) actions and some external dependencies. A solid line indicates an explicit dependency (i.e. one declared and satisfied directly within the action file itself) and a dotted line represents an implicit dependency (i.e. those not directly satisfied by an action but which _must_ be satisfied in a workflow for the action to function correctly).
 
