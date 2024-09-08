@@ -18,6 +18,8 @@ In the first instance, please report suspected security vulnerabilities using [p
 
 ## OpenSSF Scorecard
 
-All GitHub Actions projects created by [fish-shop](https://github.com/fish-shop) include an [OpenSSF Scorecard](https://openssf.org/scorecard/) workflow that generates a security score to help you decide upon the trust, risk, and security posture of each project for your use case. The `README.md` file for each project includes a badge indicating the current security score and the [OpenSSF Scorecard Report viewer](https://scorecard.dev/viewer/) can be used to gain further insight into the restrictions that each project enforces to ensure a good security footing.
+All GitHub Actions projects created by [fish-shop](https://github.com/fish-shop) include an [OpenSSF Scorecard](https://openssf.org/scorecard/) workflow that generates a security score to help you decide upon the trust, risk, and security posture for your own use case. The `README.md` file for each project includes a badge indicating the current security score and the [OpenSSF Scorecard Report viewer](https://scorecard.dev/viewer/) can be used to gain further insight into the restrictions that each project enforces to ensure a good security footing.
 
+## Dependabot
 
+[Dependabot](https://docs.github.com/en/code-security/dependabot) is used across all our projects to maintain frequent dependency updates and detect known vulnerabilities.
