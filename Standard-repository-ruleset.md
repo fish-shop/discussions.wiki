@@ -1,16 +1,16 @@
 New [fish-shop](https://github.com/fish-shop) projects use our [standard repository ruleset](https://github.com/user-attachments/files/16923441/all.json) to enforce protections on _all_ repository branches. The configuration of this ruleset is detailed in the sections that follow.
 
-### Bypass list
+## Bypass list
 
 - Organisation admin - Always allow
 - Repository admin - Allow for pull requests only
 
-### Targets
+## Targets
 
 - Default branch
 - All branches
 
-### Branch rules
+## Branch rules
 
 - Restrict creations
 - Restrict deletions
