@@ -1,10 +1,11 @@
-Our [standard repository ruleset](https://github.com/user-attachments/files/16983898/default.json) is used across [fish-shop](https://github.com/fish-shop) projects to enforce a number of rules for the default repository branch. The configuration of this ruleset is detailed in the sections that follow.
+Our [standard repository ruleset](https://github.com/user-attachments/files/16983995/default.json) is used across [fish-shop](https://github.com/fish-shop) projects to enforce a number of rules for the default repository branch. The configuration of this ruleset is detailed in the sections that follow.
 
 ## Bypass list
 
 - Organisation admin - Always allow
 - Repository admin - Allow for pull requests only
 - Maintainers - Allow for pull requests only
+- Dependabot - Allow for pull requests only
 
 ## Targets
 
