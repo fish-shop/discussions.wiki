@@ -4,6 +4,7 @@ Our [standard repository ruleset](https://github.com/user-attachments/files/1698
 
 - Organisation admin - Always allow
 - Repository admin - Allow for pull requests only
+- Maintainers - Allow for pull requests only
 
 ## Targets
 
