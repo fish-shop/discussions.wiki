@@ -27,4 +27,4 @@ All GitHub Actions projects created by [fish-shop](https://github.com/fish-shop)
 
 ## Action Hardening
 
-A number of strategies are used for hardening our GitHub Actions, including use of the [step-security/harden-runner](https://github.com/step-security/harden-runner) action in workflows, scanning commits for potential leaks using the [gitleaks/gitleaks-action](https://github.com/gitleaks/gitleaks-action), and following GitHub's [Security hardening for GitHub Actions](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions) recommendations.
+A number of strategies are used for hardening our GitHub Actions, including use of the [step-security/harden-runner](https://github.com/step-security/harden-runner) action in project workflows, scanning commits for potential leaks using the [gitleaks/gitleaks-action](https://github.com/gitleaks/gitleaks-action), and following GitHub's [Security hardening for GitHub Actions](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions) recommendations.
